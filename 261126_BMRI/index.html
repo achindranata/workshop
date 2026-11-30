@@ -266,7 +266,6 @@ html.present.pm-show .pm-x,html.present .pm-x:hover,html.present .pm-x:focus-wit
 @media (max-width:760px){ .wrap{padding:0 10px 56px;} }
 
 /* ---------- Print: one slide per 16:9 sheet ---------- */
-@page{size:1280px 720px;margin:0;}
 @media print{
   html,body{background:#fff;}
   body{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
@@ -1215,35 +1214,35 @@ label.fx-row{cursor:pointer;background:#f4f7ff}
 .bx-xt span:not(.ai){margin-left:auto;font-size:11.5px;opacity:.85}
 .mz-pr2 .bx-k .ai{flex:none}
 
-@keyframes cxWeld{10%,30%,50%{opacity:.75;transform:scale(1)}20%,40%,70%{opacity:.1;transform:scale(.6)}100%{opacity:0}}
+@keyframes cxReveal{to{opacity:1;transform:none}}
 
 @keyframes gbin{from{opacity:0;filter:blur(2px)}to{opacity:1;filter:none}}
 
-@keyframes wcMarchV{from{background-position:0 0}to{background-position:0 -11px}}
-
-@keyframes fxR{0%{box-shadow:0 0 0 0 rgba(193,63,192,.45)}100%{box-shadow:0 0 0 10px rgba(193,63,192,0)}}
-
-@keyframes wcIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-
-@keyframes wcDotVD{0%{bottom:calc(100% - 9px);opacity:0}5%{opacity:1}22%{bottom:0;opacity:1}27%,100%{bottom:0;opacity:0}}
-
-@keyframes wcDotV{0%{bottom:0;opacity:0}5%{opacity:1}22%{bottom:calc(100% - 9px);opacity:1}27%,100%{bottom:calc(100% - 9px);opacity:0}}
-
-@keyframes wcDotH{0%{left:0;opacity:0}5%{opacity:1}22%{left:calc(100% - 9px);opacity:1}27%,100%{left:calc(100% - 9px);opacity:0}}
-
 @keyframes cxBlink{50%{opacity:.38}}
-
-@keyframes wcDotHR{0%{left:calc(100% - 9px);opacity:0}5%{opacity:1}22%{left:0;opacity:1}27%,100%{left:0;opacity:0}}
-
-@keyframes cxReveal{to{opacity:1;transform:none}}
 
 @keyframes cxPulse{to{opacity:.35;transform:scale(1.09)}}
 
+@keyframes wcDotV{0%{bottom:0;opacity:0}5%{opacity:1}22%{bottom:calc(100% - 9px);opacity:1}27%,100%{bottom:calc(100% - 9px);opacity:0}}
+
 @keyframes cxFlight{to{transform:scale(1.025) translateY(-4px)}}
+
+@keyframes cxFrost{to{opacity:1}}
+
+@keyframes fxR{0%{box-shadow:0 0 0 0 rgba(193,63,192,.45)}100%{box-shadow:0 0 0 10px rgba(193,63,192,0)}}
+
+@keyframes wcMarchV{from{background-position:0 0}to{background-position:0 -11px}}
 
 @keyframes wcMarchH{from{background-position:0 0}to{background-position:11px 0}}
 
-@keyframes cxFrost{to{opacity:1}}
+@keyframes wcDotVD{0%{bottom:calc(100% - 9px);opacity:0}5%{opacity:1}22%{bottom:0;opacity:1}27%,100%{bottom:0;opacity:0}}
+
+@keyframes wcDotH{0%{left:0;opacity:0}5%{opacity:1}22%{left:calc(100% - 9px);opacity:1}27%,100%{left:calc(100% - 9px);opacity:0}}
+
+@keyframes wcDotHR{0%{left:calc(100% - 9px);opacity:0}5%{opacity:1}22%{left:0;opacity:1}27%,100%{left:0;opacity:0}}
+
+@keyframes wcIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+@keyframes cxWeld{10%,30%,50%{opacity:.75;transform:scale(1)}20%,40%,70%{opacity:.1;transform:scale(.6)}100%{opacity:0}}
 
 .x4p .lics{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .x4p .lic{display:inline-flex;align-items:center;gap:6px;font:700 11px/1 var(--ff);padding:5px 9px;border-radius:999px;border:1px solid;white-space:nowrap}
@@ -2012,77 +2011,77 @@ label.fx-row{cursor:pointer;background:#f4f7ff}
 .bx-host .dg-node.mz-ly{padding-top:6px;padding-bottom:6px;justify-content:center}
 .bx-host .dg-node.mz-ly .dg-nh{align-items:center}
 
+@keyframes pa_akflow{to{stroke-dashoffset:-11}}
+
+@keyframes pa_lpAh{0%,100%{opacity:1}50%{opacity:.55}}
+
 @keyframes pa_acMarchR{from{background-position:0 0}to{background-position:12px 0}}
 
+@keyframes pa_bxMarchD{from{background-position:0 0}to{background-position:0 12px}}
 
-@keyframes pa_lpMarchR{from{background-position:0 0}to{background-position:12px 0}}
+@keyframes pa_rwpop{from{opacity:0;transform:translateY(6px) scale(.94)}to{opacity:1;transform:none}}
+
+@keyframes pa_akout{0%,78%,100%{box-shadow:0 0 0 0 rgba(194,122,18,0)}86%{box-shadow:0 0 0 7px rgba(194,122,18,.24)}96%{box-shadow:0 0 0 0 rgba(194,122,18,0)}}
+
+@keyframes pa_xtyDot{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
 
 @keyframes pa_bxAh{0%,100%{opacity:1}50%{opacity:.55}}
 
-@keyframes pa_bxMarchR{from{background-position:0 0}to{background-position:12px 0}}
+@keyframes pa_rwbr{50%{box-shadow:0 0 0 5px rgba(122,79,194,.18)}}
 
-@keyframes pa_xtyPulse{0%{box-shadow:0 0 0 0 rgba(242,169,0,.7)}70%{box-shadow:0 0 0 9px rgba(242,169,0,0)}100%{box-shadow:0 0 0 0 rgba(242,169,0,0)}}
-
-@keyframes pa_rwgo{0%,100%{box-shadow:0 0 0 0 rgba(194,122,18,.55)}50%{box-shadow:0 0 0 7px rgba(194,122,18,0)}}
-
-@keyframes pa_xtyDots{0%{opacity:0}12%{opacity:1}85%{opacity:1;height:28px;margin-bottom:0;border-width:1px}100%{opacity:0;height:0;margin-bottom:-9px;border-width:0}}
-
-@keyframes pa_kpAh{0%,100%{opacity:1}50%{opacity:.55}}
-
-@keyframes pa_xtyIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
-
-@keyframes pa_kpMarchR{from{background-position:0 0}to{background-position:12px 0}}
+@keyframes pa_akpk2{0%,54%{transform:translateX(0);opacity:0}59%{opacity:1}78%{transform:translateX(42px);opacity:1}82%,100%{transform:translateX(46px);opacity:0}}
 
 @keyframes pa_rwspin{to{transform:rotate(360deg)}}
 
+@keyframes pa_kpMarchD{from{background-position:0 0}to{background-position:0 12px}}
+
+@keyframes pa_kpAh{0%,100%{opacity:1}50%{opacity:.55}}
+
+@keyframes pa_tyx-sh{to{background-position:-200% 0}}
+
+@keyframes pa_bxMarchR{from{background-position:0 0}to{background-position:12px 0}}
+
 @keyframes pa_rwcur{50%{opacity:0}}
+
+@keyframes pa_akpk1{0%{transform:translateX(0);opacity:0}5%{opacity:1}24%{transform:translateX(42px);opacity:1}28%,100%{transform:translateX(46px);opacity:0}}
+
+@keyframes pa_tyx-wd{from{opacity:0;transform:translateX(-18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+
+@keyframes pa_akin1{0%,100%{box-shadow:0 0 0 0 rgba(93,107,122,0)}6%{box-shadow:0 0 0 6px rgba(93,107,122,.2)}16%{box-shadow:0 0 0 0 rgba(93,107,122,0)}}
+
+@keyframes pa_xtyBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
 @keyframes pa_lpMarchD{from{background-position:0 0}to{background-position:0 12px}}
 
 @keyframes pa_acAh{0%,100%{opacity:1}50%{opacity:.55}}
 
-@keyframes pa_akpk2{0%,54%{transform:translateX(0);opacity:0}59%{opacity:1}78%{transform:translateX(42px);opacity:1}82%,100%{transform:translateX(46px);opacity:0}}
-
-@keyframes pa_bxMarchD{from{background-position:0 0}to{background-position:0 12px}}
-
-@keyframes pa_xtyDot{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
-
 @keyframes pa_rwsend{0%{transform:scale(.82)}60%{transform:scale(1.08)}100%{transform:none}}
 
-@keyframes pa_tyx-sh{to{background-position:-200% 0}}
-
-@keyframes pa_akin1{0%,100%{box-shadow:0 0 0 0 rgba(93,107,122,0)}6%{box-shadow:0 0 0 6px rgba(93,107,122,.2)}16%{box-shadow:0 0 0 0 rgba(93,107,122,0)}}
-
-@keyframes pa_kpMarchD{from{background-position:0 0}to{background-position:0 12px}}
-
-@keyframes pa_akin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes pa_xtyIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 
 @keyframes pa_rwring{0%,100%{box-shadow:0 0 0 0 rgba(194,122,18,0)}50%{box-shadow:0 0 0 8px rgba(194,122,18,.2)}}
-
-@keyframes pa_acMarchD{from{background-position:0 0}to{background-position:0 12px}}
-
-@keyframes pa_akout{0%,78%,100%{box-shadow:0 0 0 0 rgba(194,122,18,0)}86%{box-shadow:0 0 0 7px rgba(194,122,18,.24)}96%{box-shadow:0 0 0 0 rgba(194,122,18,0)}}
-
-@keyframes pa_xtyBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-
-@keyframes pa_lpAh{0%,100%{opacity:1}50%{opacity:.55}}
 
 @keyframes pa_akag{0%,24%,58%,100%{box-shadow:0 12px 30px rgba(11,61,110,.16),0 0 0 0 rgba(11,61,110,0)}
  34%,48%{box-shadow:0 12px 30px rgba(11,61,110,.16),0 0 0 7px rgba(11,61,110,.16)}}
 
-@keyframes pa_tyx-wd{from{opacity:0;transform:translateX(-18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes pa_xtyPulse{0%{box-shadow:0 0 0 0 rgba(242,169,0,.7)}70%{box-shadow:0 0 0 9px rgba(242,169,0,0)}100%{box-shadow:0 0 0 0 rgba(242,169,0,0)}}
 
-@keyframes pa_akflow{to{stroke-dashoffset:-11}}
 
-@keyframes pa_rwpop{from{opacity:0;transform:translateY(6px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes pa_lpMarchR{from{background-position:0 0}to{background-position:12px 0}}
 
-@keyframes pa_akpk1{0%{transform:translateX(0);opacity:0}5%{opacity:1}24%{transform:translateX(42px);opacity:1}28%,100%{transform:translateX(46px);opacity:0}}
+@keyframes pa_acMarchD{from{background-position:0 0}to{background-position:0 12px}}
+
+@keyframes pa_xtyDots{0%{opacity:0}12%{opacity:1}85%{opacity:1;height:28px;margin-bottom:0;border-width:1px}100%{opacity:0;height:0;margin-bottom:-9px;border-width:0}}
+
+@keyframes pa_kpMarchR{from{background-position:0 0}to{background-position:12px 0}}
+
+@keyframes pa_rwgo{0%,100%{box-shadow:0 0 0 0 rgba(194,122,18,.55)}50%{box-shadow:0 0 0 7px rgba(194,122,18,0)}}
 
 @keyframes pa_rwfd{from{opacity:0}to{opacity:1}}
 
 @keyframes pa_rwrow{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 
-@keyframes pa_rwbr{50%{box-shadow:0 0 0 5px rgba(122,79,194,.18)}}
+@keyframes pa_akin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
 .phrw .lic{display:inline-flex;align-items:center;gap:6px;font:700 11px/1 var(--ff);padding:5px 9px;border-radius:999px;border:1px solid;white-space:nowrap}
 .phrw .lic.basic{color:#3d6b00;background:var(--gsoft);border-color:#c9e08e}
 .phrw .lic.prem{color:#fff;background:var(--red);border-color:var(--red)}
@@ -2153,11 +2152,11 @@ label.fx-row{cursor:pointer;background:#f4f7ff}
 .phrw .wq-tag .who{background:#fff;color:var(--navy)}
 .phrw .wq-ref{color:#0b5fa5}
 
-@keyframes wq_pulse{0%{box-shadow:0 0 0 0 rgba(0,102,74,.45)}70%{box-shadow:0 0 0 8px rgba(0,102,74,0)}100%{box-shadow:0 0 0 0 rgba(0,102,74,0)}}
-
 @keyframes wq_rise{from{transform:translateY(12px);opacity:.4}to{transform:none;opacity:1}}
 
 @keyframes wq_bub{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+@keyframes wq_pulse{0%{box-shadow:0 0 0 0 rgba(0,102,74,.45)}70%{box-shadow:0 0 0 8px rgba(0,102,74,0)}100%{box-shadow:0 0 0 0 rgba(0,102,74,0)}}
 .cpfull{display:flex;}
 .mdl-r .cpf-main{position:relative;}
 .mdl-r .cph-toolbar{order:-1;justify-content:space-between;align-items:center;padding:8px 14px 10px;}
@@ -2411,11 +2410,11 @@ label.fx-row{cursor:pointer;background:#f4f7ff}
 .agd .ac-in{margin-bottom:10px}
 @media (prefers-reduced-motion:reduce){.agd .ac-host .dg-seg,.agd .ac-host .dg-ah{animation:none!important}}
 
-@keyframes ad_acMarchR{from{background-position:0 0}to{background-position:12px 0}}
-
 @keyframes ad_acMarchD{from{background-position:0 0}to{background-position:0 12px}}
 
 @keyframes ad_acAh{0%,100%{opacity:1}50%{opacity:.55}}
+
+@keyframes ad_acMarchR{from{background-position:0 0}to{background-position:12px 0}}
 .agd .dg{color:#1f2330;}
 .agd .m2-intro{margin:0 0 8px;font-size:14.5px;line-height:1.5;color:var(--ink-soft);}
 .agd .ac-ch{background:#0D2B5B;}
@@ -2477,7 +2476,21 @@ label.fx-row{cursor:pointer;background:#f4f7ff}
 @media (max-width:760px){.tn-pr{display:none;} .prd-l{grid-template-columns:1fr;}}
 @media (max-width:1000px) and (min-width:761px){.prd-l{grid-template-columns:1fr 1fr;}}
 html.present .tn-pr{display:none;}
-@media print{ .prd{display:none !important;} .slide.pr-skip{display:none !important;} }
+/* Print: one slide per A4 landscape page, kept 16:9, scaled to the full page width and centered */
+@page{size:A4 landscape;margin:0;}
+@media print{
+  html,body{width:297mm !important;margin:0 !important;padding:0 !important;background:#fff !important;}
+  .wrap{width:297mm !important;max-width:none !important;margin:0 !important;padding:0 !important;}
+  .deck,.deck > section{display:block !important;margin:0 !important;padding:0 !important;}
+  .slide{display:flex !important;align-items:center;justify-content:center;width:297mm !important;height:209.4mm !important;
+    margin:0 !important;padding:0 !important;border:0 !important;background:#fff !important;overflow:hidden !important;
+    break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid;}
+  .slide.pr-last{break-after:auto;page-break-after:auto;}
+  .slide-frame{flex:none !important;width:1122px !important;height:631.1px !important;aspect-ratio:auto !important;overflow:hidden !important;}
+  .slide-canvas{transform:scale(.876563) !important;transform-origin:0 0 !important;}
+  .prd{display:none !important;}
+  .slide.pr-skip{display:none !important;}
+}
 </style>
 </head>
 <body>
@@ -3375,7 +3388,7 @@ window.addEventListener("beforeprint",function(){s.classList.add("k1","k2");sync
    <button type="button" data-q="rg">Apply</button>
   </div>
   <div class="prd-l" id="prd-l"></div>
-  <div class="prd-f"><span id="prd-n"></span><span class="prd-tip">In the print dialog, choose landscape and turn on background graphics.</span>
+  <div class="prd-f"><span id="prd-n"></span><span class="prd-tip">Prints one slide per A4 landscape page. In the print dialog, turn on background graphics.</span>
    <button type="button" class="prd-c" id="prd-c">Cancel</button><button type="button" class="prd-go" id="prd-go">Print selected</button></div>
  </div>
 </div>
@@ -3442,11 +3455,17 @@ window.addEventListener("beforeprint",function(){s.classList.add("k1","k2");sync
     if(e.key==='Enter'&&e.target===rg){e.preventDefault();e.stopImmediatePropagation();var on=parse(rg.value);setAll(function(n){return on[n];});return;}
     if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' ','Enter'].indexOf(e.key)>=0) e.stopImmediatePropagation();
   },true);
-  function clear(){slides.forEach(function(s){s.classList.remove('pr-skip');});}
+  function clear(){slides.forEach(function(s){s.classList.remove('pr-skip','pr-last');});}
   go.addEventListener('click',function(){
     var on={}; sel().forEach(function(n){on[n]=1;});
     slides.forEach(function(s){s.classList.toggle('pr-skip',!on[+s.getAttribute('data-slide')]);});
     close(); setTimeout(function(){window.print();},60);
+  });
+  /* the last printed slide must not force an empty trailing page */
+  window.addEventListener('beforeprint',function(){
+    slides.forEach(function(s){s.classList.remove('pr-last');});
+    var vis=slides.filter(function(s){return !s.classList.contains('pr-skip');});
+    if(vis.length) vis[vis.length-1].classList.add('pr-last');
   });
   window.addEventListener('afterprint',clear);
   sync();
