@@ -728,13 +728,38 @@ html.present.pm-show .pm-x,html.present .pm-x:hover,html.present .pm-x:focus-wit
 .two-out i{display:block;font-style:normal;font-size:12px;color:var(--ink-faint);}
 .html-ic{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:#e34c26;color:#fff;font:800 9.5px/1 var(--font);flex:none;}
 .feat .ft-k + .live3{margin-top:4px;}
+/* ---------- Print / PDF button ---------- */
+.tn-print{background:var(--surface);color:var(--cp-ink-accent);border:1px solid var(--line-2);box-shadow:none;margin-inline-start:-6px;}
+.tn-print:hover{background:var(--cp-chip);filter:none;}
+@media screen and (max-width:760px){ .tn-print{display:none;} }
+@media print{
+  .demo.js-ready [data-seq]{display:revert !important;}
+  .demo .cc-hello{display:none !important;}
+  .demo .wd-pane{display:flex !important;}
+  .demo .cc-main{margin-right:300px;}
+  .demo .cc-file{max-width:none;}
+  .demo .dm-run{visibility:hidden;}
+  .dy-pop{display:none !important;}
+  .dm-spin,.dm-pulse,.demo [data-seq]{animation:none !important;}
+  .slide-fit{transform:none !important;width:auto !important;}
+}
+@media print{ .s-comic .cx{transform:none !important;zoom:.665;} .s-comic .cx-wrap{overflow:hidden;} }
+@media print{
+  .jkt .cv-mid > *,.jkt .tk-panel{opacity:1 !important;transform:none !important;}
+  .jk-mrt{transform:translateX(760px);} .jk-bus{transform:translateX(880px);} .jk-bajaj{transform:translateX(690px);}
+  .jk-fw{opacity:1;transform:none;}
+}
+@media print{
+  .s-cover.jkt .cv-title .grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#7c4ddf;}
+  .jkt.night .tk-title{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ffb3d9;}
+}
 
 </style>
 </head>
 <body>
 
 <div class="topnav" id="topnav">
-<div class="tn-r1"><span class="tn-brand" aria-hidden="true"><svg class="tn-ms" viewBox="0 0 23 23" aria-hidden="true"><rect width="11" height="11" fill="#f25022"/><rect x="12" width="11" height="11" fill="#7fba00"/><rect y="12" width="11" height="11" fill="#00a4ef"/><rect x="12" y="12" width="11" height="11" fill="#ffb900"/></svg><i></i><span class="cplogo"></span></span><div class="tn-t">Excel your productivity with Copilot · Kementerian PU · Microsoft Copilot</div><nav class="tn-l" aria-label="Sections"><a class="tn-a" href="#cover" data-first="1" data-last="4" title="00 · Opening"><b>00</b><em>Opening</em></a><a class="tn-a" href="#section-1" data-first="5" data-last="6" title="01 · Demo 1 · Regulation review"><b>01</b><em>Demo 1 · Regulation review</em></a><a class="tn-a" href="#section-2" data-first="7" data-last="8" title="02 · Demo 2 · Data to decisions"><b>02</b><em>Demo 2 · Data to decisions</em></a><a class="tn-a" href="#closing" data-first="9" data-last="9" title="03 · Thank You"><b>03</b><em>Thank You</em></a></nav><button type="button" class="tn-p" id="tn-present" title="Present full screen (Esc to exit)"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Present</button></div>
+<div class="tn-r1"><span class="tn-brand" aria-hidden="true"><svg class="tn-ms" viewBox="0 0 23 23" aria-hidden="true"><rect width="11" height="11" fill="#f25022"/><rect x="12" width="11" height="11" fill="#7fba00"/><rect y="12" width="11" height="11" fill="#00a4ef"/><rect x="12" y="12" width="11" height="11" fill="#ffb900"/></svg><i></i><span class="cplogo"></span></span><div class="tn-t">Excel your productivity with Copilot · Kementerian PU · Microsoft Copilot</div><nav class="tn-l" aria-label="Sections"><a class="tn-a" href="#cover" data-first="1" data-last="4" title="00 · Opening"><b>00</b><em>Opening</em></a><a class="tn-a" href="#section-1" data-first="5" data-last="6" title="01 · Demo 1 · Regulation review"><b>01</b><em>Demo 1 · Regulation review</em></a><a class="tn-a" href="#section-2" data-first="7" data-last="8" title="02 · Demo 2 · Data to decisions"><b>02</b><em>Demo 2 · Data to decisions</em></a><a class="tn-a" href="#closing" data-first="9" data-last="9" title="03 · Thank You"><b>03</b><em>Thank You</em></a></nav><button type="button" class="tn-p" id="tn-present" title="Present full screen (Esc to exit)"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Present</button><button type="button" class="tn-p tn-print" id="tn-print" title="Save as PDF — one slide per page"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>Print / PDF</button></div>
 <div class="tn-r2"><button type="button" class="tn-arw" id="tn-prev" aria-label="Previous slide"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M7.5 2.5 4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><nav class="tn-s" id="tn-s" aria-label="Slides in this section">
 <div class="tn-set" data-first="1" data-last="9"><span class="tn-g" data-first="1" data-last="4"><a class="tn-gk" href="#slide-1" title="Cover">Cover</a><a class="tn-c" href="#slide-1" data-slide="1" data-t="Cover" title="Slide 1 · Cover">1</a><a class="tn-c" href="#slide-2" data-slide="2" data-t="Opening" title="Slide 2 · Opening">2</a><a class="tn-c" href="#slide-3" data-slide="3" data-t="A day in my life with Copilot" title="Slide 3 · A day in my life with Copilot">3</a><a class="tn-c" href="#slide-4" data-slide="4" data-t="How do we prompt? The icing fix" title="Slide 4 · How do we prompt? The icing fix">4</a></span><span class="tn-g" data-first="5" data-last="6"><a class="tn-gk" href="#section-1" title="01 · Demo 1 · Regulation review">01</a><a class="tn-c" href="#slide-5" data-slide="5" data-t="Demo 1 · Use case and prompt" title="Slide 5 · Demo 1 · Use case and prompt">5</a><a class="tn-c" href="#slide-6" data-slide="6" data-t="Demo 1 · Live run" title="Slide 6 · Demo 1 · Live run">6</a></span><span class="tn-g" data-first="7" data-last="8"><a class="tn-gk" href="#section-2" title="02 · Demo 2 · Data to decisions">02</a><a class="tn-c" href="#slide-7" data-slide="7" data-t="Demo 2 · Dummy workbook" title="Slide 7 · Demo 2 · Dummy workbook">7</a><a class="tn-c" href="#slide-8" data-slide="8" data-t="Demo 2 · One prompt, two outputs" title="Slide 8 · Demo 2 · One prompt, two outputs">8</a></span><span class="tn-g" data-first="9" data-last="9"><a class="tn-gk" href="#slide-9" title="Thank You">End</a><a class="tn-c" href="#slide-9" data-slide="9" data-t="Thank You" title="Slide 9 · Thank You">9</a></span></div>
 </nav><button type="button" class="tn-arw" id="tn-next" aria-label="Next slide"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="tn-meta"><span class="tn-pos" id="tn-pos" aria-live="polite"><b>Slide 1 of 9</b></span></span></div>
@@ -1318,6 +1343,35 @@ html.present.pm-show .pm-x,html.present .pm-x:hover,html.present .pm-x:focus-wit
       else if (e.key === 'ArrowRight') { e.stopImmediatePropagation(); e.preventDefault(); open((i + 1) % pops.length); }
       else if (e.key === 'ArrowLeft') { e.stopImmediatePropagation(); e.preventDefault(); open((i - 1 + pops.length) % pops.length); }
     }, true);
+  });
+})();
+/* ---- Print / PDF: one slide per page, interactive slides in their finished state ---- */
+(function(){
+  'use strict';
+  var btn = document.getElementById('tn-print');
+  function finish(){
+    document.querySelectorAll('.demo').forEach(function(d){
+      d.querySelectorAll('[data-seq]').forEach(function(el){
+        el.classList.add('on');
+        if (el.classList.contains('dm-type')) el.textContent = '';
+      });
+      d.querySelectorAll('.cc-work').forEach(function(w){ w.classList.add('ok'); });
+      d.querySelectorAll('.dm-st').forEach(function(s){ s.classList.remove('act'); s.classList.add('fin'); });
+      d.classList.add('started', 'done', 'pane');
+    });
+    document.querySelectorAll('.dy-pop').forEach(function(p){ p.hidden = true; });
+    var cx = document.getElementById('cx');
+    if (cx) {
+      cx.classList.add('started', 'ctx-on', 'goal-on', 'src-on', 'exp-on');
+      cx.querySelectorAll('[data-reveal]').forEach(function(w){ w.classList.add('revealed'); });
+      var alt = document.getElementById('cx-alt'); if (alt) alt.textContent = '15,000';
+    }
+  }
+  window.addEventListener('beforeprint', finish);
+  if (btn) btn.addEventListener('click', function(){
+    if (document.fullscreenElement && document.exitFullscreen) { try { document.exitFullscreen(); } catch (e) {} }
+    finish();
+    setTimeout(function(){ window.print(); }, 60);
   });
 })();
 
