@@ -818,6 +818,178 @@ ol.stp li::before{background:var(--phr-navy)}
 .tk-qr .t3{color:var(--ink-faint);opacity:1;font-size:12px}
 html.present,html.present body,html.present .slide.is-shown{background:#0c1724}
 
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(216,30,30,.45)}70%{box-shadow:0 0 0 8px rgba(216,30,30,0)}100%{box-shadow:0 0 0 0 rgba(216,30,30,0)}}
+@keyframes rise{from{transform:translateY(12px);opacity:.4}to{transform:none;opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{50%{opacity:0}}
+.hint{display:inline-flex;align-items:center;gap:7px;font:600 12px/1 var(--ff);color:var(--navy);background:var(--sky);border:1px solid #cfe0ee;border-radius:999px;padding:6px 11px}
+.hint .dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(216,30,30,.5);animation:pulse 1.8s infinite}
+.s1 .top .hint{white-space:nowrap}
+.cw{position:relative;height:100%;display:flex;flex-direction:column}
+.cw-ui{flex:1;display:grid;grid-template-columns:150px 1fr 214px;border:1px solid #cfd8e3;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 28px rgba(16,40,70,.14);font-size:12px;min-height:0}
+.cw-rail{background:#f6f7f9;border-right:1px solid #e3e8ee;padding:12px 10px;display:flex;flex-direction:column;gap:8px}
+.cw-brand{display:flex;align-items:center;gap:7px;font-weight:700;font-size:13px}
+.cw-brand .cp{width:20px;height:18px}
+.cw-segs{display:flex;background:#e9edf2;border-radius:8px;padding:2px}
+.cw-segs span{flex:1;text-align:center;font-size:10.5px;padding:4px 0;border-radius:6px;color:var(--mut)}
+.cw-segs span.on{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.cw-new{display:flex;align-items:center;gap:6px;font-weight:600;padding:6px 8px;border-radius:8px;border:1px solid #dfe5ec;background:#fff}
+.cw-nav{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.cw-nav li{display:flex;align-items:center;gap:7px;padding:5px 7px;border-radius:6px;color:var(--ink2);font-size:11.5px}
+.cw-nav li i{width:12px;height:12px;border-radius:3px;border:1.5px solid #9aa7b4;flex:none}
+.cw-nav li.sel{background:#e4eef8;color:var(--navy);font-weight:700}
+.cw-rh{margin:6px 0 0;font:700 10px/1 var(--ff);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.cw-main{display:flex;flex-direction:column;min-width:0;min-height:0}
+.cw-top{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid #eef1f5;font-weight:700;font-size:12.5px}
+.cw-top .lics .lic{font-size:9.5px;padding:3px 7px}
+.cw-cv{flex:1;position:relative;padding:12px 14px;display:flex;flex-direction:column;min-height:0}
+.cw-idle{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.cw-hero{font-size:19px;font-weight:700;color:var(--ink);margin:0}
+.cw-cmp{display:flex;align-items:flex-start;gap:8px;width:100%;text-align:left;border:1.5px solid var(--blue2);border-radius:14px;padding:11px 12px;background:#fff;cursor:pointer;box-shadow:0 0 0 4px rgba(18,117,187,.12);transition:box-shadow .2s,transform .2s}
+.cw-cmp:hover,.cw-cmp:focus-visible{box-shadow:0 0 0 6px rgba(18,117,187,.2);transform:translateY(-1px);outline:none}
+.cw-cmp .pl{color:var(--mut);font-size:15px;line-height:1}
+.cw-cmp .ph{flex:1;font-size:12.5px;line-height:1.45;color:var(--ink)}
+.cw-cmp .snd{width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;flex:none;font-weight:700}
+.cw-click{font-size:11.5px;color:var(--red);font-weight:700;display:flex;align-items:center;gap:7px}
+.cw-run{display:none;flex:1;flex-direction:column;gap:9px;overflow:hidden;min-height:0}
+.cw.run .cw-idle{display:none}
+.cw.run .cw-run{display:flex}
+.cb{max-width:92%;border-radius:12px;padding:9px 12px;line-height:1.45;font-size:12px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s}
+.cb.show{opacity:1;transform:none}
+.cb.me{align-self:flex-end;background:#e8f1fa;color:var(--ink)}
+.cb.ai{align-self:flex-start;background:#f5f6f8;border:1px solid #e6eaef;color:var(--ink)}
+.cb small{display:block;color:var(--mut);font-size:10.5px;margin-top:4px}
+.cb .apr{margin-top:8px;border:1px solid #f0c6c6;background:#fff;border-radius:8px;padding:7px 9px}
+.cb .apr b{display:block;font-size:11.5px;margin-bottom:6px}
+.cb .apr .bt{display:flex;gap:6px}
+.cb .apr button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;cursor:pointer}
+.cb .apr button.ok{background:var(--navy);border-color:var(--navy);color:#fff}
+.cb .apr button:disabled{opacity:.55;cursor:default}
+.cb .open{margin-top:8px;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--blue2);color:var(--blue2);background:#fff;border-radius:8px;padding:5px 10px;font-size:11.5px;font-weight:700;cursor:pointer}
+.cb .open:hover{background:var(--sky)}
+.cw-foot{display:none;align-items:center;gap:8px;border-top:1px solid #eef1f5;padding:8px 12px}
+.cw.run .cw-foot{display:flex}
+.cw-foot .ph{flex:1;border:1px solid #dfe5ec;border-radius:999px;padding:6px 12px;color:#98a3ae;font-size:11.5px}
+.cw-reset{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:700;color:var(--navy);cursor:pointer}
+.cw-reset:hover{background:var(--sky)}
+.cw-wsp{border-left:1px solid #e3e8ee;background:#fbfcfd;padding:12px;display:flex;flex-direction:column;gap:6px;min-height:0;overflow:hidden}
+.cw-wh{display:flex;justify-content:space-between;font-weight:700;font-size:12.5px;margin:0}
+.cw-sh{display:flex;justify-content:space-between;align-items:center;margin:6px 0 2px;font:700 10px/1 var(--ff);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.cw-cnt{font-size:10px;color:var(--navy);background:#e4eef8;border-radius:999px;padding:3px 7px;letter-spacing:0}
+.cw-cnt.done{background:#e3f1d3;color:#3d6b00}
+.cw-wl,.cw-wf{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.cw-wl li{display:flex;gap:7px;align-items:flex-start;font-size:11px;line-height:1.35;color:var(--ink2)}
+.cw-wl li.dim,.cw-wf li.dim{color:#9aa5b1}
+.ck{width:15px;height:15px;border-radius:50%;border:1.5px solid #b9c3cd;flex:none;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:9px;color:#fff;font-weight:700}
+.ck.spin{border-color:var(--blue2);border-right-color:transparent;animation:spin .8s linear infinite}
+.ck.ok{background:#3d8b0f;border-color:#3d8b0f}
+.ck.wait{background:#f2a33a;border-color:#f2a33a}
+.cw-wf li{display:flex;gap:7px;align-items:center;font-size:11px;line-height:1.3;color:var(--ink2)}
+.ft{width:18px;height:18px;border-radius:4px;flex:none;font-size:9px;font-weight:800;color:#fff;display:flex;align-items:center;justify-content:center}
+.ft.h{background:#e8590c}
+.ft.w{background:#185abd}
+.ft.m{background:#0f6cbd}
+.ft.x{background:#107c41}
+.ft.t{background:#5b5fc7}
+.cw-wf button.of{all:unset;display:flex;gap:7px;align-items:center;font-size:11px;line-height:1.3;color:var(--blue2);font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.cw-wf button.of:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+.cw .hide{display:none !important}
+.cw-cap{margin:8px 0 0;font-size:11.5px;color:var(--mut);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.db-url .ft{width:16px;height:16px}
+.fx-area{flex:1 1 auto;min-height:0;position:relative;overflow:hidden;margin-top:12px}
+.fx-area.top0{margin-top:0}
+.fx{position:absolute;top:0;left:0;transform-origin:0 0}
+.in-line{font-size:15.5px;line-height:1.5;color:var(--ink-soft)}
+@media (prefers-color-scheme: dark){.fx-area{background:#fff;}}
+.ins-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:372px 1fr;gap:26px;margin-top:14px}
+.ins-grid>.ins-r{display:flex;flex-direction:column;min-height:0}
+.ins-grid>.ins-r .fx-area{margin-top:0}
+.ins-grid ol.stp li{font-size:15px}
+.ins-try{margin-top:12px;font-size:14px;color:var(--ink-soft)}
+.ins .cw-ui{grid-template-columns:150px 1fr 214px}
+.ins:not(.run) .cw-ui{grid-template-columns:150px 1fr}
+.ins:not(.run) .cw-wsp{display:none}
+.ins .cw-idle{justify-content:flex-start;gap:0;padding-top:4px}
+.in-ban{width:100%;display:flex;align-items:center;gap:10px;border:1px solid #dfe3e8;border-radius:12px;padding:9px 12px;text-align:left}
+.in-ban .ic{width:18px;height:18px;border:1.5px solid #555;border-radius:5px;transform:rotate(45deg);flex:none;margin:0 3px}
+.in-ban .t{flex:1;font-size:11.5px;line-height:1.4;color:#555}
+.in-ban .t b{display:block;color:#1a1a1a;font-size:12px}
+.in-ban .try{background:#1a1a1a;color:#fff;border-radius:8px;padding:6px 14px;font-weight:700;font-size:11.5px}
+.in-hero{align-self:flex-start;margin:46px 0 14px 14px;font:400 25px/1.2 Georgia,"Times New Roman",serif;color:#1a1a1a}
+.in-cmp{width:100%;border:1px solid #dfe3e8;border-radius:20px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.06);padding:12px 14px 10px;text-align:left}
+.in-chip{display:inline-flex;align-items:center;gap:9px;border:1px solid #e3e6ea;border-radius:10px;padding:7px 12px 7px 9px;position:relative;margin-bottom:6px;animation:rise .35s}
+.in-chip .fi{width:22px;height:22px;border-radius:5px;background:#e8eef6;color:#3a5a8c;font:700 9px/22px var(--ff);text-align:center}
+.in-chip b{display:block;font-size:12px;color:#1a1a1a}
+.in-chip small{display:block;font-size:10.5px;color:#666}
+.in-chip .x{position:absolute;top:-7px;right:-7px;width:15px;height:15px;border-radius:50%;background:#1a1a1a;color:#fff;font-size:9px;line-height:15px;text-align:center}
+.in-txt{all:unset;box-sizing:border-box;display:block;width:100%;min-height:30px;padding:6px 2px;font-size:13.5px;color:#1a1a1a;cursor:text}
+.in-txt .phd{color:#9a9a9a}
+.in-txt .car{display:inline-block;width:1px;height:15px;background:#1a1a1a;vertical-align:-2px;margin-left:1px;animation:blink 1s steps(1) infinite}
+.in-bar{display:flex;align-items:center;gap:12px;margin-top:4px}
+.in-bar .sp{flex:1}
+.in-plus{all:unset;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;color:#444;cursor:pointer}
+.in-mic{width:9px;height:14px;border:1.6px solid #444;border-radius:6px}
+.in-send{all:unset;width:28px;height:28px;border-radius:50%;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;cursor:pointer}
+.in-send:disabled{background:#c9c9c9;cursor:default}
+.in-tgt{box-shadow:0 0 0 0 rgba(216,30,30,.5);animation:pulse 1.8s infinite;outline:2px solid #d81e1e;outline-offset:2px;border-radius:999px}
+.in-txt.in-tgt{border-radius:8px}
+.in-plus:focus-visible,.in-send:focus-visible,.in-txt:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+.in-dis{margin:8px 0 0;font-size:10px;color:#777;text-align:center;width:100%}
+.ins .cw-click{margin-top:10px}
+.in-sug{width:100%;margin-top:14px;text-align:left}
+.in-sug p{margin:0 0 6px;font-size:11px;font-weight:700;color:#333}
+.in-sug .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.in-sug .c{border:1px solid #e3e6ea;border-radius:12px;padding:10px 12px;font-size:11.5px;line-height:1.35;color:#333;display:flex;gap:9px;align-items:center}
+.in-sug .c i{width:26px;height:26px;border-radius:6px;background:#fbe3dc;flex:none}
+.ins .cb.me .in-chip{margin:0 0 6px;background:#fff;animation:none}
+.ins .cw-run{overflow:auto;scrollbar-width:thin}
+.ins .cb.in-wide{max-width:100%}
+.ap-card{opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s;display:none}
+.ap-card.show{opacity:1;transform:none;display:block}
+.ap-top{display:flex;align-items:center;justify-content:space-between;margin:2px 0 7px}
+.ap-nav{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#333}
+.ap-nav button{all:unset;cursor:pointer;font-size:14px;color:#555;padding:0 3px}
+.ap-nav button:focus-visible,.ap-ft button:focus-visible,.ap-allb:focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+.ap-all{display:flex;align-items:center;background:#1a1a1a;border-radius:9px;color:#fff}
+.ap-allb{all:unset;cursor:pointer;padding:6px 11px;font-size:11.5px;font-weight:700;border-radius:9px}
+.ap-allb.in-tgt{outline-offset:3px}
+.ap-dd{border-left:1px solid #555;padding:4px 7px;font-size:10px}
+.ap-all.done{background:#3d8b0f}
+.ap-box{border:1px solid #e3e6ea;border-radius:12px;padding:9px 12px;background:#fff}
+.ap-h{display:flex;align-items:center;gap:7px;font-weight:700;font-size:12.5px;margin-bottom:4px}
+.ap-ic{width:10px;height:12px;border:1.5px solid #333;border-radius:2px}
+.ap-st{margin-left:auto;font-size:10.5px;font-weight:700;color:#3d8b0f}
+.ap-row{display:grid;grid-template-columns:66px 1fr;gap:8px;padding:4px 0;border-bottom:1px solid #eef0f3;font-size:11px;color:#333}
+.ap-row>span:first-child{color:#666}
+.ap-row b{font-weight:400;color:#1a1a1a;display:block}
+.ap-row small{display:block;color:#777;font-size:10px}
+.ap-ft{display:flex;align-items:center;gap:7px;margin-top:7px;font-size:10.5px;color:#666}
+.ap-ft span{flex:1}
+.ap-ft button{border:1px solid #d6d9de;background:#fff;border-radius:7px;padding:4px 10px;font-size:11px;font-weight:700;cursor:pointer;color:#1a1a1a}
+.ap-ft button.ok{background:#1a1a1a;border-color:#1a1a1a;color:#fff}
+.ap-ft button:disabled{opacity:.5;cursor:default}
+.ap-hint{display:flex;justify-content:center;margin-top:8px}
+.ap-card.all .ap-hint{display:none}
+.rb .cw-ui{grid-template-columns:150px 1fr 214px}
+.rb .cb:not(.show){display:none}
+.rb .cb.in-wide{max-width:100%}
+.rb .in-cmp{padding:7px 12px 6px;border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.rb .in-txt{min-height:22px;font-size:12px;padding:3px 2px}
+.rb .in-chip{margin:0 6px 4px 0;padding:5px 10px 5px 7px}
+.rb .in-chip b{font-size:11.5px}
+.rb .cb .in-chip{background:#fff;animation:none}
+.rb-open.in-tgt{border-radius:8px}
+.rb .ft.p{background:#c43e1c}
+.rb .ft.i{background:#6b6b6b}
+@media (prefers-color-scheme: dark){.fx-area{background:transparent}}
+.cell p,.gl .tx,.rr,.in-line,.uc-line,ol.stp li{color:#242424}
+.ins-dl{display:flex;align-items:center;gap:12px;margin-top:14px;padding:11px 18px;border-radius:999px;background:#1A1A1A;color:#fff;text-decoration:none;width:max-content;max-width:100%;transition:background .15s,transform .15s}
+.ins-dl:hover{background:#3F3F3F;transform:translateY(-1px)}
+.ins-dl:focus-visible{outline:3px solid #B9ECFE;outline-offset:2px}
+.ins-dl svg{width:22px;height:22px;flex:none}
+.ins-dl b{display:block;font:400 16px/1.2 var(--font-d);letter-spacing:-.01em;color:#fff}
+.ins-dl small{display:block;font-size:12.5px;color:#D8F5FC;margin-top:2px}
+@media print{.ins-dl{display:none}}
 /* welcome + install */
 .hiw{display:grid;grid-template-columns:1fr 440px;gap:40px;margin-top:16px;align-items:start}
 .hiw-hi{font-size:40px}
@@ -828,7 +1000,7 @@ html.present,html.present body,html.present .slide.is-shown{background:#0c1724}
 .hiw-pm{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 12px;margin:0 2px;border:0;border-radius:999px;background:#0B3D6E;color:#fff;font:700 12.5px/1 var(--font);vertical-align:2px;cursor:pointer}
 .hiw-pm:hover{background:#2E8CCC}
 .hiw-pm:focus-visible,.ins-dl:focus-visible{outline:3px solid #8CBE1F;outline-offset:2px}
-.hiw-k,.ins-k{font:700 11.5px/1.2 var(--font);letter-spacing:.14em;text-transform:uppercase;color:#D81E1E;margin-bottom:8px}
+.hiw-k{font:700 11.5px/1.2 var(--font);letter-spacing:.14em;text-transform:uppercase;color:#D81E1E;margin-bottom:8px}
 .hiw-pick{display:flex;flex-direction:column}
 .hiw-seg{display:flex;gap:6px;padding:5px;border-radius:999px;background:#fff;border:1px solid #c9d6e3;margin-bottom:12px}
 .hiw-b{flex:1;height:42px;border:0;border-radius:999px;background:transparent;color:#3d4f63;font:400 17px/1 var(--font);cursor:pointer;transition:background .15s,color .15s}
@@ -850,7 +1022,6 @@ html.present,html.present body,html.present .slide.is-shown{background:#0c1724}
 .hiw-more p{flex:1;font-size:15.5px;line-height:1.45;color:#243447}
 .hiw-links{display:flex;gap:10px;flex:none}
 .hiw-links .pill{text-decoration:none}
-.ins-grid{display:grid;grid-template-columns:1fr 470px;gap:36px;margin-top:16px;align-items:start}
 .stp{list-style:none;margin:0;padding:0;counter-reset:stp}
 .stp li{position:relative;padding:8px 0 8px 44px;border-top:1px solid var(--line);font-size:15px;line-height:1.45;color:#243447;counter-increment:stp}
 .stp li:first-child{border-top:0}
@@ -861,15 +1032,12 @@ html.present,html.present body,html.present .slide.is-shown{background:#0c1724}
 .ins-dl svg{width:22px;height:22px;flex:none}
 .ins-dl b{display:block;font:700 15px/1.2 var(--font);color:#fff}
 .ins-dl small{display:block;font-size:12px;color:#ffe3e3;margin-top:2px}
-.ins-r{display:flex;flex-direction:column;gap:10px}
-.ins-c{display:flex;gap:14px;align-items:flex-start;padding:11px 16px}
-.ins-c h4{margin:0 0 3px;color:#0B3D6E}
-.ins-c p{font-size:13.5px;line-height:1.4;color:#243447;margin:0}
-.ins-c small{display:block;margin-top:4px;font-size:11.5px;color:#5d6b7a}
-.ins-n{flex:none;font:700 18px/1 var(--font);color:#2E8CCC;padding-top:2px}
-.ins-note{padding:11px 16px}
-.ins-note h4{margin:0 0 3px}
-.ins-note p{font-size:13.5px;line-height:1.4;margin:0}
+.ins-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:372px 1fr;gap:26px;margin-top:14px}
+.ins-grid>.ins-r{display:flex;flex-direction:column;min-height:0}
+.ins-grid>.ins-r .fx-area{margin-top:0;flex:1 1 auto;min-height:0}
+.ins-try{margin-top:12px;font-size:13.5px;color:#3d4f63}
+.ins-try b{color:#0B3D6E}
+.cw-brand .cw-ico{width:18px;height:18px;border-radius:5px;background:#0B3D6E;display:inline-block}
 @media print{.ins-dl,.hiw-pm,.hiw-seg{display:none}.slide .hiw-p[hidden]{display:flex!important}.hiw-p{min-height:0!important;margin-bottom:8px}}
 </style>
 </head>
@@ -917,7 +1085,7 @@ html.present,html.present body,html.present .slide.is-shown{background:#0c1724}
   <div class="s-foot"><span class="note snum"><b>0.1</b>Welcome</span><span class="pg">02 / 18</span></div>
 </div></div></div>
 <div class="slide s-blank" id="slide-3" data-slide="3"><div class="slide-frame"><div class="slide-canvas">
-  <div class="slide-body"><div class="slide-fit"><div class="eyebrow"><b>00</b> · Install</div><h2 class="s-title">How to install these skills</h2><p class="s-lead">Six steps in Cowork turn this skill pack into three skills you can use in any task.</p><div class="s-rule"></div>
+  <div class="slide-body"><div class="eyebrow"><b>00</b> · Install</div><h2 class="s-title">How to install these skills</h2><div class="s-rule"></div>
 <div class="ins-grid">
 <div><ol class="stp">
 <li><b>Open Cowork</b> and start a new task.</li>
@@ -927,14 +1095,79 @@ html.present,html.present body,html.present .slide.is-shown{background:#0c1724}
 <li><b>Select Approve All (3):</b> Cowork shows one <i>Copy file</i> approval per skill, into your Cowork folder / skills. Approve all three to install them.</li>
 <li><b>Make it yours:</b> later, give the html-deck skill your logo and design — see slide 1.6.</li>
 </ol>
-<a class="ins-dl" href="install-these-skills-phr.html" download="install-these-skills-phr.html" aria-label="Download install-these-skills-phr.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0l-4-4m4 4l4-4M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Download install-these-skills-phr.html</b><small>The file to attach in step 2</small></span></a></div>
-<div class="ins-r"><div class="ins-k">What gets installed</div>
-<div class="cell ins-c"><span class="ins-n">01</span><div><h4>html-deck</h4><p>Builds a self-contained HTML deck with this cover, navigation, present mode, sections and closing.</p><small>Cowork folder / skills / html-deck</small></div></div>
-<div class="cell ins-c"><span class="ins-n">02</span><div><h4>diagram</h4><p>Builds a pre-designed, static diagram page for any flow, layer or process.</p><small>Cowork folder / skills / diagram</small></div></div>
-<div class="cell ins-c"><span class="ins-n">03</span><div><h4>interactive-diagram</h4><p>Builds a clickable diagram with pop-up detail for each component, for any use case.</p><small>Cowork folder / skills / interactive-diagram</small></div></div>
-<div class="cell tint ins-note"><h4>Each skill stands alone</h4><p>None of the three depends on the others or on this file once installed. Start a new task to use them.</p></div>
-</div>
-</div></div></div>
+<a class="ins-dl" href="install-these-skills-phr.html" download="install-these-skills-phr.html" aria-label="Download install-these-skills-phr.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0l-4-4m4 4l4-4M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Download install-these-skills-phr.html</b><small>The file to attach in step 2</small></span></a><p class="ins-try"><b>Try it:</b> select <b>+</b> in the mock-up, then follow the red hints.</p></div>
+<div class="ins-r"><div class="fx-area"><div class="fx " style="width:880px;height:560px"><div class="phr ins-wrap" style="height:100%"><div class="cw ins" id="in-cw" style="height:100%">
+ <div class="cw-ui">
+  <aside class="cw-rail">
+   <div class="cw-brand"><span class="ico cw-ico"></span>Cowork</div>
+   <div class="cw-segs"><span class="on">Home</span><span>Code</span><span>Autopilot</span></div>
+   <div class="cw-new"><span>+</span>New task</div>
+   <ul class="cw-nav"><li><i></i>My tasks</li><li><i></i>Automations</li><li><i></i>Customize</li></ul>
+   <p class="cw-rh">Pinned</p>
+   <ul class="cw-nav"><li class="sel" id="in-pin"><i></i>New task</li><li><i></i>[ Pinned task ]</li><li><i></i>[ Pinned task ]</li></ul>
+  </aside>
+  <div class="cw-main">
+   <div class="cw-cv">
+    <div class="cw-idle">
+     <div class="in-ban"><span class="ic"></span><span class="t"><b>Great news! You have access to Cowork</b>Ask Cowork to sort your unread emails and draft replies for your review.</span><span class="try">Try it</span></div>
+     <p class="in-hero">What can I do for you?</p>
+     <div class="in-cmp">
+      <div class="in-chip hide" id="in-chip"><span class="fi">&lt;/&gt;</span><span><b>install-these-skills-phr</b><small>HTML file</small></span><span class="x">×</span></div>
+      <button class="in-txt" type="button" id="in-txt" disabled aria-label="Type the request"><span class="phd">Give Cowork a task</span></button>
+      <div class="in-bar"><button class="in-plus in-tgt" type="button" id="in-plus" aria-label="Attach a file">+</button><span class="sp"></span><span class="in-mic" aria-hidden="true"></span><button class="in-send" type="button" id="in-send" disabled aria-label="Send">↑</button></div>
+     </div>
+     <p class="in-dis">AI-generated content may be incorrect.</p>
+     <span class="cw-click"><span class="hint" style="padding:5px 10px"><span class="dot"></span><span id="in-hint">Select + to attach install-these-skills-phr.html</span></span></span>
+     <div class="in-sug"><p>Try these next</p><div class="row"><div class="c"><i></i>Schedule my weekly status report</div><div class="c"><i></i>Draft replies for Teams &amp; email</div><div class="c"><i></i>Make a pitch deck in PowerPoint</div></div></div>
+    </div>
+    <div class="cw-run" aria-live="polite">
+     <div class="cb me" data-t="0"><div class="in-chip"><span class="fi">&lt;/&gt;</span><span><b>install-these-skills-phr</b><small>HTML file</small></span></div><div>Install these skills:</div></div>
+     <div class="cb ai" data-t="900">I'll read the ReadMe in install-these-skills-phr.html and create three skills, each on its own: html-deck, diagram and interactive diagram. I'll ask before saving them.<small>Task running · you can close this window</small></div>
+     <div class="cb ai in-wide" data-t="6600">All three skills are built, each on its own: <b>HTML deck</b>, <b>Diagram</b> and <b>Interactive diagram</b>. None depends on the others or on your file. Approve the copies below to put them in your skills folder.<small>3 background tasks complete ›</small></div>
+     <div class="ap-card" data-t="6800" id="in-ap">
+      <div class="ap-top"><span class="ap-nav"><button type="button" id="in-prev" aria-label="Previous approval">←</button><span id="in-pg">1 of 3</span><button type="button" id="in-next" aria-label="Next approval">→</button></span><span class="ap-all"><button type="button" class="ap-allb in-tgt" id="in-all">Approve All (3)</button><span class="ap-dd" aria-hidden="true">⌄</span></span></div>
+      <div class="ap-box">
+       <div class="ap-h"><span class="ap-ic" aria-hidden="true"></span>Copy file<span class="ap-st" id="in-st"></span></div>
+       <div class="ap-row"><span>To</span><span><b id="in-to">Your Cowork folder / skills / html-deck</b><small>Files here are kept across all your tasks.</small></span></div>
+       <div class="ap-row"><span>Overwrite</span><span>Yes</span></div>
+       <div class="ap-row"><span>Recursive</span><span>Yes</span></div>
+       <div class="ap-row"><span>Source</span><span id="in-src">working/html-deck</span></div>
+       <div class="ap-ft"><span id="in-note">Please review the details before approving.</span><button type="button" id="in-cancel">Cancel</button><button type="button" class="ok" id="in-one">Approve</button></div>
+      </div>
+      <span class="cw-click ap-hint" id="in-aph"><span class="hint" style="padding:5px 10px"><span class="dot"></span>Select Approve All (3) to install the three skills</span></span>
+     </div>
+     <div class="cb ai" id="in-fin">Done. The three skills are in your Cowork folder / skills: html-deck, diagram and interactive-diagram. Start a new task to use them.</div>
+    </div>
+   </div>
+   <div class="cw-foot"><span class="ph">Message Cowork</span><button class="cw-reset" type="button" id="in-reset">Reset</button></div>
+  </div>
+  <aside class="cw-wsp">
+   <p class="cw-wh">Workspace <span>×</span></p>
+   <p class="cw-sh">Steps <span class="cw-cnt" id="in-cnt">0 / 5</span></p>
+   <ul class="cw-wl" id="in-steps">
+    <li class="dim"><span class="ck"></span><span>Read the ReadMe and the three references</span></li>
+    <li class="dim"><span class="ck"></span><span>Build the html-deck skill and its 8-slide template</span></li>
+    <li class="dim"><span class="ck"></span><span>Build the diagram skill</span></li>
+    <li class="dim"><span class="ck"></span><span>Build the interactive diagram skill</span></li>
+    <li class="dim"><span class="ck"></span><span>Copy the three skills to your skills folder</span></li>
+   </ul>
+   <p class="cw-sh">Output</p>
+   <ul class="cw-wf" id="in-out">
+    <li class="dim pre"><span class="ft" style="background:#c9d1da">—</span><span>Nothing yet</span></li>
+    <li class="hide" data-t="2400"><span class="ft h">S</span><span>html-deck skill</span></li>
+    <li class="hide" data-t="3500"><span class="ft h">S</span><span>diagram skill</span></li>
+    <li class="hide" data-t="4600"><span class="ft h">S</span><span>interactive diagram skill</span></li>
+   </ul>
+   <p class="cw-sh">References</p>
+   <ul class="cw-wf" id="in-ref">
+    <li class="dim pre"><span class="ft" style="background:#c9d1da">—</span><span>Nothing yet</span></li>
+    <li class="hide" data-t="1300"><span class="ft h">H</span><span>install-these-skills-phr.html</span></li>
+   </ul>
+  </aside>
+ </div>
+ <p class="cw-cap"><span>Illustrative mock-up of the Cowork experience. Steps and timing are for demonstration only.</span></p>
+</div></div></div></div></div>
+</div></div>
   <div class="s-foot"><span class="note snum"><b>0.2</b>Install</span><span class="pg">03 / 18</span></div>
 </div></div></div>
 </section>
@@ -1709,5 +1942,54 @@ pop.querySelector('.pop-next').addEventListener('click',function(){stepPop(1);})
 
 })();</script>
 <script>(function(){var seg=document.querySelector(".hiw-seg");if(seg){var bs=[].slice.call(seg.querySelectorAll(".hiw-b"));function sel(k,f){bs.forEach(function(b){var on=b.getAttribute("data-wl")===k;b.classList.toggle("on",on);b.setAttribute("aria-selected",on?"true":"false");b.tabIndex=on?0:-1;var p=document.getElementById(b.getAttribute("aria-controls"));p.hidden=!on;if(on){p.classList.remove("on-in");void p.offsetWidth;p.classList.add("on-in");if(f)b.focus();}});}bs.forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();sel(b.getAttribute("data-wl"));});b.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();e.stopPropagation();sel(b.getAttribute("data-wl")==="html"?"pptx":"html",true);}});});}var pm=document.querySelector("[data-hiw-present]");if(pm)pm.addEventListener("click",function(){var t=document.getElementById("tn-present");if(t)t.click();});})();</script>
+<script>
+(function(){
+var cw=document.getElementById('in-cw');if(!cw)return;
+var plus=document.getElementById('in-plus'),txt=document.getElementById('in-txt'),send=document.getElementById('in-send'),chip=document.getElementById('in-chip'),hint=document.getElementById('in-hint');
+var steps=[].slice.call(document.querySelectorAll('#in-steps li')),cnt=document.getElementById('in-cnt'),ap=document.getElementById('in-ap'),all=document.getElementById('in-all'),one=document.getElementById('in-one'),cancel=document.getElementById('in-cancel'),fin=document.getElementById('in-fin'),runEl=cw.querySelector('.cw-run');
+var SK=['html-deck','diagram','interactive-diagram'],done=[0,0,0],cur=0;
+var timers=[],STEP_T=[1500,2400,3500,4600,6600],PROMPT='Install these skills:';
+function T(fn,ms){timers.push(setTimeout(fn,ms));}
+function tgt(el){[plus,txt,send].forEach(function(b){b.classList.toggle('in-tgt',b===el);});}
+function setStep(i,s){var li=steps[i],ck=li.querySelector('.ck');li.classList.remove('dim');ck.className='ck '+s;ck.textContent=s==='ok'?'✓':(s==='wait'?'!':'');}
+function countDone(){var n=steps.filter(function(li){return li.querySelector('.ck').classList.contains('ok');}).length;cnt.textContent=n+' / 5';cnt.classList.toggle('done',n===5);}
+function reset(){timers.forEach(clearTimeout);timers=[];cw.classList.remove('run');
+  chip.classList.add('hide');txt.innerHTML='<span class="phd">Give Cowork a task</span>';txt.disabled=true;send.disabled=true;plus.disabled=false;tgt(plus);
+  hint.textContent='Select + to attach install-these-skills-phr.html';
+  cw.querySelectorAll('.cb').forEach(function(b){b.classList.remove('show');});
+  steps.forEach(function(li){li.classList.add('dim');li.querySelector('.ck').className='ck';li.querySelector('.ck').textContent='';});
+  cw.querySelectorAll('#in-out li[data-t],#in-ref li[data-t]').forEach(function(li){li.classList.add('hide');});
+  cw.querySelectorAll('#in-out li.pre,#in-ref li.pre').forEach(function(li){li.classList.remove('hide');});
+  ap.classList.remove('show','all');done=[0,0,0];cur=0;all.disabled=false;all.textContent='Approve All (3)';all.classList.add('in-tgt');all.parentNode.classList.remove('done');show();countDone();}
+function show(){document.getElementById('in-pg').textContent=(cur+1)+' of 3';document.getElementById('in-to').textContent='Your Cowork folder / skills / '+SK[cur];
+  document.getElementById('in-src').textContent='working/'+SK[cur];document.getElementById('in-st').textContent=done[cur]?'✓ Approved':'';
+  one.disabled=!!done[cur];cancel.disabled=!!done[cur];document.getElementById('in-note').textContent=done[cur]?'Copied to your skills folder.':'Please review the details before approving.';}
+function bottom(){runEl.scrollTop=runEl.scrollHeight;}
+function finish(){ap.classList.add('all');all.disabled=true;all.classList.remove('in-tgt');all.textContent='✓ Approved (3)';all.parentNode.classList.add('done');
+  setStep(4,'ok');countDone();fin.classList.add('show');setTimeout(bottom,60);}
+function approve(i){done[i]=1;var n=done.indexOf(0);if(n<0){show();finish();return;}cur=n;show();var left=done.filter(function(x){return !x;}).length;all.textContent='Approve All ('+left+')';}
+function attach(){chip.classList.remove('hide');plus.disabled=true;txt.disabled=false;tgt(txt);txt.innerHTML='<span class="phd">Give Cowork a task</span><span class="car"></span>';hint.textContent='Select the prompt box to type the request';}
+function type(instant){txt.disabled=true;tgt(null);
+  if(instant){txt.innerHTML=PROMPT+'<span class="car"></span>';return;}
+  var i=0;txt.innerHTML='<span class="car"></span>';
+  (function k(){i++;txt.innerHTML=PROMPT.slice(0,i)+'<span class="car"></span>';if(i<PROMPT.length){T(k,45);}else{send.disabled=false;tgt(send);hint.textContent='Select ↑ to send';}})();}
+function run(instant){tgt(null);send.disabled=true;cw.classList.add('run');
+  var f=instant?function(fn){fn();}:function(fn,ms){T(fn,ms);};
+  cw.querySelectorAll('.cb[data-t],#in-ap').forEach(function(b){f(function(){b.classList.add('show');setTimeout(bottom,40);},+b.getAttribute('data-t'));});
+  STEP_T.forEach(function(t,i){f(function(){setStep(i,'spin');},t-700);f(function(){setStep(i,i===4?'wait':'ok');countDone();},t);});
+  cw.querySelectorAll('#in-out li[data-t],#in-ref li[data-t]').forEach(function(li){f(function(){li.classList.remove('hide');var p=li.parentNode.querySelector('.pre');if(p)p.classList.add('hide');},+li.getAttribute('data-t'));});}
+plus.addEventListener('click',attach);
+txt.addEventListener('click',function(){type(false);});
+send.addEventListener('click',function(){run(false);});
+document.getElementById('in-reset').addEventListener('click',reset);
+all.addEventListener('click',function(){done=[1,1,1];show();finish();});
+one.addEventListener('click',function(){approve(cur);});
+cancel.addEventListener('click',function(){document.getElementById('in-note').textContent='Not copied yet. Select Approve All to install the skills.';});
+document.getElementById('in-prev').addEventListener('click',function(){cur=(cur+2)%3;show();});
+document.getElementById('in-next').addEventListener('click',function(){cur=(cur+1)%3;show();});
+window.addEventListener('beforeprint',function(){if(!cw.classList.contains('run')){attach();type(true);run(true);}if(!ap.classList.contains('all')){done=[1,1,1];show();finish();}});
+reset();
+})();
+</script>
 </body>
 </html>
